@@ -1,0 +1,126 @@
+﻿@inject IHttpContextAccessor Accessor
+@using Microsoft.AspNetCore.Http
+@using Microsoft.Data.SqlClient
+@{
+    var username = Accessor.HttpContext.Session.GetString("username");
+    var role = Accessor.HttpContext.Session.GetString("role");
+
+    // If role is not set but username exists, fetch role from DB
+    if (!string.IsNullOrEmpty(username) && string.IsNullOrEmpty(role))
+    {
+        try
+        {
+            var connectionString = "Server=localhost,1433;Database=EmployeeDb;User Id=sa;Password=ImDanielFourman-CEOOf2Post!;TrustServerCertificate=True;";
+            using var conn = new SqlConnection(connectionString);
+            conn.Open();
+            var cmd = new SqlCommand("SELECT role FROM Users WHERE uname = @username", conn);
+            cmd.Parameters.AddWithValue("@username", username);
+            using var reader = cmd.ExecuteReader();
+            if (reader.Read())
+            {
+                role = reader.GetString(0);
+                Accessor.HttpContext.Session.SetString("role", role); // Cache it in session
+            }
+        }
+        catch
+        {
+            role = null;
+        }
+    }
+
+    // Get user count
+    int userCount = 0;
+    try
+    {
+        var connectionString = "Server=localhost,1433;Database=EmployeeDb;User Id=sa;Password=ImDanielFourman-CEOOf2Post!;TrustServerCertificate=True;";
+        using var conn = new SqlConnection(connectionString);
+        conn.Open();
+        var cmd = new SqlCommand("SELECT COUNT(*) FROM Users", conn);
+        userCount = (int)cmd.ExecuteScalar();
+    }
+    catch
+    {
+        userCount = 0;
+    }
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] -2Post</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/_2Post.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center">
+                    <a class="navbar-brand" asp-area="" asp-page="/Index">2Post</a>
+                    <ul class="navbar-nav ms-3">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Post">Post!</a>
+                        </li>
+                        <li class="nav-item">
+                            @if (string.IsNullOrEmpty(username))
+                            {
+                                <a class="nav-link text-dark" asp-area="" asp-page="/Login">Login</a>
+                            }
+                            else
+                            {
+                                <a href="/Logout" class="nav-link btn btn-danger p-0" style="text-decoration: none;">
+                                    Logout
+                                </a>
+                            }
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Policy">Policy</a>
+                        </li>
+                        @if (role == "Admin")
+                        {
+                            <li class="nav-item">
+                        <a class="nav-link text-dark" asp-area="" asp-page="/Admin">Admin panel</a>
+                            </li>
+                        }
+                        @if (!string.IsNullOrEmpty(username))
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-area="" asp-page="/Profile">Profile</a>
+                            </li>
+                        }
+
+                    </ul>
+                    <span class="badge bg-primary ms-4">Users: @userCount</span>
+                </div>
+                @if (!string.IsNullOrEmpty(username))
+                {
+                    <div class="text-end">
+                        <span class="text-muted">Hello, <strong>@username</strong>!</span>
+                    </div>
+                }
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top mt-5 py-3">
+        <a href="/Shared/Feedback" class="text-primary" style="text-decoration: underline; cursor: pointer;">
+            Give us a feedback!
+        </a>
+        <span class="text-muted">&copy; 2Post</span>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

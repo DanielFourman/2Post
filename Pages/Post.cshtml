@@ -1,0 +1,25 @@
+@page
+@model ProjectWeb.Pages.PostModel
+@{
+    ViewData["Title"] = "Create Post";
+}
+
+<h2>Create Post</h2>
+
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <p class="text-danger">@Model.ErrorMessage</p>
+}
+
+<form method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label for="postContent">Your Post</label>
+        <!-- Use asp-for to bind the model property to the textarea -->
+        <textarea class="form-control" asp-for="PostContent" rows="4"></textarea>
+    </div>
+    <div class="form-group mt-2">
+        <label for="imageUpload">Optional Image</label>
+        <input type="file" name="imageUpload" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary mt-3">Post</button>
+</form>

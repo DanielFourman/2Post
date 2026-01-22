@@ -1,0 +1,167 @@
+@page
+@model ProjectWeb.Pages.SignupModel
+@{
+    ViewData["Title"] = "Sign up";
+}
+<h2>Create your 2Post account!</h2>
+<p>NEVER use your real name. Pick a cool username instead.</p>
+
+<div class="signup-form">
+    <form method="post">
+        <label>Username<br/>
+        <input name="username" type="text" value="@Model.inUsername" required maxlength="15" />
+        <!-- שדה להזנת שם משתמש, חובה, עד 15 תווים, הערך נשמר מהמודל -->
+        </label><br/>
+        @if (!string.IsNullOrEmpty(Model.UsernameError))
+        {
+            <p style="color:red;">@Model.UsernameError</p>
+            // מציג הודעת שגיאה לשם משתמש אם קיימת
+        }
+        <br/>
+        <label>Password<br/>
+        <input name="password" type="password" required maxlength="255" />
+        <!-- שדה להזנת סיסמה, חובה, עד 255 תווים -->
+        </label><br/>
+        @if (!string.IsNullOrEmpty(Model.PasswordError))
+        {
+            <p style="color:red;">@Model.PasswordError</p>
+            // מציג הודעת שגיאה לסיסמה אם קיימת
+        }
+        <br/>
+        <label>Year Born<br/>
+            <select name="yearborn" required>
+                <option value="">Select year</option>
+                @for (int y = 2025; y >= 1900; y--)
+                {
+                    <option value="@y" selected="@(Model.inYearBorn == y.ToString() ? "selected" : null)">@y</option>
+                    // יוצר אפשרויות לשנים מ-2025 עד 1900, בוחר את השנה שנבחרה במודל
+                }
+            </select>
+        </label><br/>
+        <label>Phone<br/>
+        <input name="phone" type="text" maxlength="20" value="@Model.inPhone" />
+        <!-- שדה להזנת טלפון, עד 20 תווים, הערך נשמר מהמודל -->
+        </label><br/>
+        <label>Gender<br/>
+            <div style="display: flex; gap: 16px; align-items: center;">
+                <input type="radio" id="genderMale" name="gender" value="Male" @(Model.inGender == "Male" ? "checked" : "") required />
+                <label for="genderMale" style="margin-bottom:0;">Male</label>
+                <input type="radio" id="genderFemale" name="gender" value="Female" @(Model.inGender == "Female" ? "checked" : "") required />
+                <label for="genderFemale" style="margin-bottom:0;">Female</label>
+                <input type="radio" id="genderOther" name="gender" value="Other" @(Model.inGender == "Other" ? "checked" : "") required />
+                <label for="genderOther" style="margin-bottom:0;">Other</label>
+                <!-- שלושה כפתורי רדיו לבחירת מגדר, כל אחד נבחר לפי הערך במודל -->
+            </div>
+        </label><br/>
+        <label>Hobby 1<br/>
+        <input name="hobby" type="text" maxlength="50" value="@Model.inHobby" />
+        <!-- שדה להזנת תחביב ראשון, עד 50 תווים, הערך נשמר מהמודל -->
+        </label><br/>
+        <label>Hobby 2<br/>
+        <input name="hobby2" type="text" maxlength="50" value="@Model.inHobby2" />
+        <!-- שדה להזנת תחביב שני, עד 50 תווים, הערך נשמר מהמודל -->
+        </label><br/>
+        <label>Hobby 3<br/>
+        <input name="hobby3" type="text" maxlength="50" value="@Model.inHobby3" />
+        <!-- שדה להזנת תחביב שלישי, עד 50 תווים, הערך נשמר מהמודל -->
+        </label><br/>
+
+        <button type="submit" class="header-btn">Create Account</button>
+        <a href="/Login">already have an account?</a>
+    </form>
+</div>
+
+@using Microsoft.AspNetCore.Mvc.RazorPages;
+@using Microsoft.Data.SqlClient;
+@using Microsoft.AspNetCore.Http;
+@using System.Text.RegularExpressions;
+
+@functions {
+    public class SignupModel : PageModel
+    {
+        public string inUsername;
+        public string inPassword;
+        public string inYearBorn;
+        public string inPhone;
+        public string inGender;
+        public string inHobby;
+        public string inHobby2;
+        public string inHobby3;
+        public string inRole = "User";
+        public string UsernameError = "";
+        public string PasswordError = "";
+        public string Message = "";
+
+        public void OnGet()
+        {
+        }
+
+        public void OnPost()
+        {
+            inUsername = Request.Form["username"];
+            inPassword = Request.Form["password"];
+            inYearBorn = Request.Form["yearborn"];
+            inPhone = Request.Form["phone"];
+            inGender = Request.Form["gender"];
+            inHobby = Request.Form["hobby"];
+            inHobby2 = Request.Form["hobby2"];
+            inHobby3 = Request.Form["hobby3"];
+
+            bool isValid = true;
+
+            string connectionString = "Server=localhost,1433;Database=EmployeeDb;User Id=sa;Password=ImDanielFourman-CEOOf2Post!;TrustServerCertificate=True;";
+            using SqlConnection conn = new SqlConnection(connectionString);
+            conn.Open();
+
+            SqlCommand checkCmd = new SqlCommand("SELECT COUNT(*) FROM Users WHERE uName = @inUsername", conn);
+            checkCmd.Parameters.AddWithValue("@inUsername", inUsername);
+            int count = (int)checkCmd.ExecuteScalar();
+            if (count > 0)
+            {
+                UsernameError = "Username is already taken. Try something else.";
+                isValid = false;
+            }
+
+            if (string.IsNullOrEmpty(inPassword) || inPassword.Length < 8)
+            {
+                PasswordError = "Password must be 8 characters or more.";
+                isValid = false;
+            }
+            else
+            {
+                bool hasUpper = Regex.IsMatch(inPassword, "[A-Z]");
+                bool hasDigit = Regex.IsMatch(inPassword, "[0-9]");
+                bool hasSpecial = Regex.IsMatch(inPassword, "[^a-zA-Z0-9]");
+
+                if (!hasUpper || !hasDigit || !hasSpecial)
+                {
+                    PasswordError = "Password must have at least one uppercase letter, one number, and one special character.";
+                    isValid = false;
+                }
+            }
+
+            if (!isValid)
+                return;
+
+            string query = @"INSERT INTO Users 
+                (uName, pass, YearBorn, Phone, Gender, Hobby, Hobby2, Hobby3, Role) 
+                VALUES 
+                (@inUsername, @inPassword, @inYearBorn, @inPhone, @inGender, @inHobby, @inHobby2, @inHobby3, @inRole)";
+            using var cmd = new SqlCommand(query, conn);
+            cmd.Parameters.AddWithValue("@inUsername", inUsername);
+            cmd.Parameters.AddWithValue("@inPassword", inPassword);
+            cmd.Parameters.AddWithValue("@inYearBorn", string.IsNullOrEmpty(inYearBorn) ? (object)DBNull.Value : int.Parse(inYearBorn));
+            cmd.Parameters.AddWithValue("@inPhone", string.IsNullOrEmpty(inPhone) ? (object)DBNull.Value : inPhone);
+            cmd.Parameters.AddWithValue("@inGender", string.IsNullOrEmpty(inGender) ? (object)DBNull.Value : inGender);
+            cmd.Parameters.AddWithValue("@inHobby", string.IsNullOrEmpty(inHobby) ? (object)DBNull.Value : inHobby);
+            cmd.Parameters.AddWithValue("@inHobby2", string.IsNullOrEmpty(inHobby2) ? (object)DBNull.Value : inHobby2);
+            cmd.Parameters.AddWithValue("@inHobby3", string.IsNullOrEmpty(inHobby3) ? (object)DBNull.Value : inHobby3);
+            cmd.Parameters.AddWithValue("@inRole", string.IsNullOrEmpty(inRole) ? (object)DBNull.Value : inRole);
+            cmd.ExecuteNonQuery();
+
+            HttpContext.Session.SetString("username", inUsername);
+
+            Response.Redirect("/Index");
+        }
+    }
+}

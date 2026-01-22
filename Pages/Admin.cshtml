@@ -1,0 +1,93 @@
+@page
+@model ProjectWeb.Pages.AdminModel
+@{
+    ViewData["Title"] = "User Search";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form method="get">
+    <label>First Field:</label>
+    <select name="field1" id="field1" onchange="toggleInput('field1', 'query1')">
+        <option value="uName">Username</option>
+        <option value="Hobby">Hobby 1</option>
+        <option value="Hobby2">Hobby 2</option>
+        <option value="Hobby3">Hobby 3</option>
+        <option value="Gender">Gender</option>
+        <option value="YearBorn">Year Born</option>
+    </select>
+    <div id="query1">
+        <input type="text" name="value1" />
+    </div>
+
+    <br />
+    <label>Second Field:</label>
+    <select name="field2" id="field2" onchange="toggleInput('field2', 'query2')">
+        <option value="uName">Username</option>
+        <option value="Hobby">Hobby 1</option>
+        <option value="Hobby2">Hobby 2</option>
+        <option value="Hobby3">Hobby 3</option>
+        <option value="Gender">Gender</option>
+        <option value="YearBorn">Year Born</option>
+    </select>
+    <div id="query2">
+        <input type="text" name="value2" />
+    </div>
+
+    <br />
+    <label>Condition:</label>
+    <input type="radio" name="op" value="AND" checked /> AND
+    <input type="radio" name="op" value="OR" /> OR
+
+    <br/><br/>
+    <button type="submit">Search</button>
+</form>
+
+<p>@Model.Msg</p>
+
+<table border="1">
+    <tr>
+        <th>Username</th>
+        <th>Password</th>
+        <th>Hobby 1</th>
+        <th>Hobby 2</th>
+        <th>Hobby 3</th>
+        <th>Phone</th>
+        <th>Gender</th>
+        <th>Year Born</th>
+        <th>Role</th>
+        <th>Delete</th>
+    </tr>
+    @Html.Raw(Model.TableHtml)
+</table>
+
+<script>
+function toggleInput(fieldId, containerId) {
+    var field = document.getElementById(fieldId).value;
+    var container = document.getElementById(containerId);
+
+    var inputName = (containerId == "query1") ? "value1" : "value2";
+
+    if (field == "Gender") {
+        var html = "";
+        html += "<label><input type='radio' name='" + inputName + "' value='Male' /> Male</label>";
+        html += "<label><input type='radio' name='" + inputName + "' value='Female' /> Female</label>";
+        html += "<label><input type='radio' name='" + inputName + "' value='Other' /> Other</label>";
+        container.innerHTML = html;
+    }
+    else if (field == "YearBorn") {
+        var date = new Date();
+        var currentYear = date.getFullYear();
+        var html = "<select name='" + inputName + "'>";
+        for (var i = 0; i < 100; i++) {
+            var year = currentYear - i;
+            html += "<option value='" + year + "'>" + year + "</option>";
+        }
+        html += "</select>";
+        container.innerHTML = html;
+    }
+    else {
+        container.innerHTML = "<input type='text' name='" + inputName + "' />";
+    }
+}
+</script>

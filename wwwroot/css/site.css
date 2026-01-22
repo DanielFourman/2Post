@@ -1,0 +1,558 @@
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+  html {
+    font-size: 14px;
+    scroll-behavior: smooth;
+    position: relative;
+    min-height: 100%;
+    background: linear-gradient(to bottom right, #184b15, #31511E);
+  }
+
+  @media (min-width: 768px) {
+    html {
+      font-size: 16px;
+    }
+  }
+
+  /* General styling */
+  body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom right, #0e2711, #31511E);
+    margin: 0;
+    color: #F6FCDF;
+  }
+
+  /* General styling for the admin page */
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1e1e1e; /* Dark background */
+    color: #f6fcdf; /* Light text color */
+    margin: 0;
+    padding: 20px;
+  }
+
+  /* Form styling */
+  form {
+    background: #1A1A19;
+    padding: 30px 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    width: 340px;
+    margin: 30px auto;
+    animation: fadeIn 0.6s ease-in-out;
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #859F3D;
+  }
+
+  /* Page title styling */
+  h2 {
+    text-align: center;
+    color: #859f3d; /* Accent color */
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 0.95em;
+    color: #F6FCDF;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #F6FCDF;
+  }
+
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #859F3D;
+    border-radius: 6px;
+    background-color: #31511E;
+    color: #F6FCDF;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  input[type="text"]:focus,
+  input[type="password"]:focus {
+    border-color: #F6FCDF;
+    outline: none;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to right, #859F3D, #31511E);
+    color: #1A1A19;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+
+  button:hover {
+    background: linear-gradient(to right, #31511E, #859F3D);
+    transform: translateY(-1px);
+  }
+
+  button:active {
+    transform: scale(0.98);
+  }
+
+  .btn:focus,
+  .btn:active:focus,
+  .btn-link.nav-link:focus,
+  .form-control:focus,
+  .form-check-input:focus {
+    box-shadow: 0 0 0 0.2rem #3b2a85, 0 0 0 0.3rem #F6FCDF;
+  }
+
+  /* Error message styling */
+  .error-text {
+    color: red;
+    margin-top: 4px;
+    margin-bottom: 8px;
+    font-size: 0.95em;
+  }
+
+  /* Error message styling */
+  .text-danger {
+    color: #ff4d4d; /* Danger red color */
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  /* Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Navbar styling */
+  .navbar {
+    background-color: transparent !important; /* Make the navbar background invisible */
+    border: none; /* Remove any borders */
+    box-shadow: none; /* Remove any shadows */
+  }
+
+  a.navbar-brand {
+    color: #F6FCDF;
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    text-shadow: 0 1px 2px rgba(133, 159, 61, 0.5);
+    -webkit-text-stroke: 0.2px #859F3D;
+  }
+
+  .navbar-brand:hover {
+    color: #859F3D;
+    text-shadow: 0 0 5px #F6FCDF;
+  }
+
+  /* Navbar links */
+  .nav-link {
+    color: #F6FCDF !important; /* Keep the links visible */
+    font-weight: 500;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .nav-link:hover {
+    color: #859F3D !important; /* Change link color on hover */
+  }
+
+  .navbar-nav {
+    align-items: center;
+  }
+
+  .navbar .btn-link {
+    background: none;
+    border: none;
+    box-shadow: none;
+    text-decoration: none;
+  }
+
+  /* Container for post cards */
+  .container {
+      display: flex;
+      flex-wrap: wrap; /* Allow posts to wrap to the next row if needed */
+      justify-content: center; /* Center posts horizontally */
+      gap: 10px; /* Add spacing between posts */
+      padding: 0; /* Remove extra padding inside the container */
+      margin: 0; /* Remove any margin around the container */
+  }
+
+  /* Center the table on the page */
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: #1e1e1e; /* Match the page background */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  /* Post container styling */
+  .Post {
+      background-color: #2a2828; /* Dark background for posts */
+      border-radius: 10px;
+      padding: 20px; /* Internal spacing inside the post */
+      box-sizing: border-box; /* Include padding and border in width calculation */
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      color: #F6FCDF; /* Light text color */
+      position: relative; /* For positioning the delete button */
+      transition: background 0.3s ease;
+      overflow: hidden; /* Prevent content overflow */
+  }
+
+  /* Small post styling */
+  .Post.small {
+      flex: 1 1 30%; /* Take up 30% of the row */
+      max-width: 30%; /* Ensure it doesn't grow beyond 30% */
+  }
+
+  /* Big post styling */
+  .Post.big {
+      flex: 1 1 65%; /* Take up 65% of the row */
+      max-width: 65%; /* Ensure it doesn't grow beyond 65% */
+  }
+
+  /* Hover effect for posts */
+  .Post:hover {
+      background-color: #2a2a2a;
+  }
+
+  /* Username styling */
+  .Post-username {
+    font-size: 1em;
+    font-weight: bold;
+    color: #F6FCDF;
+    margin-bottom: 10px;
+  }
+
+  /* Admin username with RGB glow animation */
+  .admin-username {
+    color: rgb(49, 97, 129);
+    font-weight: bold;
+    animation: rgbGlow 3s infinite;
+    text-shadow: 0 0 5px rgb(58, 100, 108);
+  }
+
+  /* Post content styling */
+  .Post-content {
+      display: flex; /* Use flexbox to align image and text side by side */
+      align-items: flex-start; /* Align items at the top */
+      gap:  5px; /* Add spacing between the image and text */
+      margin-bottom: 1px;
+      color: #F6FCDF; /* Light text color */
+      text-align: left; /* Align text to the left */
+      white-space: pre-line; /* Preserve line breaks */
+  }
+
+  /* Image inside post content */
+  .Post-content img {
+      flex-shrink: 0; /* Prevent the image from shrinking */
+      max-width: 400px; /* Limit the width of the image */
+      max-height: 100px; /* Limit the height of the image */
+      border-radius: 8px;
+      object-fit: cover; /* Ensure the image covers its container without distortion */
+      display: block;
+  }
+
+  /* Datetime styling */
+  .Post-datetime {
+    font-size: 0.85em;
+    color: #b2c2bf; /* Muted color for the date */
+    margin-top: 10px;
+    text-align: right; /* Align the date to the right */
+  }
+
+  /* Delete button styling */
+  .delete-button {
+    position: absolute;
+    bottom: 10px; /* Place it in the lower-right corner */
+    right: 10px;
+    background-color: #ff4d4d; /* Danger red color */
+    color: white;
+    border: none;
+    border-radius: 50%; /* Make it circular */
+    width: 20px; /* Tiny size */
+    height: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0; /* Remove padding */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Optional: Add a shadow */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+
+  /* Show delete button when hovering over the post */
+  .Post:hover .delete-button {
+    display: block;
+  }
+
+  /* Delete button hover effect */
+  .delete-button:hover {
+    background-color: #d93636; /* Darker red on hover */
+    transform: scale(1.1); /* Slightly enlarge on hover */
+  }
+
+  /* RGB glow animation for admin username */
+  @keyframes rgbGlow {
+    0% { color: rgb(49, 97, 129); text-shadow: 0 0 5px rgb(58, 100, 108); }
+    25% { color: rgb(155, 153, 170); text-shadow: 0 0 5px rgb(97, 99, 109); }
+    50% { color: rgb(115, 115, 129); text-shadow: 0 0 5px rgb(61, 115, 122); }
+    75% { color: rgb(47, 133, 135); text-shadow: 0 0 5px rgb(155, 136, 234); }
+    100% { color: rgb(75, 156, 159); text-shadow: 0 0 5px rgb(29, 141, 205); }
+  }
+
+  /* Table styling */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 1em;
+    text-align: left;
+    background-color: #2a2a2a; /* Slightly lighter background for the table */
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  table thead tr {
+    background-color: #3b3a30; /* Darker header background */
+    color: #f6fcdf; /* Light text color */
+    font-weight: bold;
+  }
+
+  table th, table td {
+    padding: 12px 15px;
+    border: 1px solid #444; /* Subtle border */
+  }
+
+  table tbody tr:nth-child(even) {
+    background-color: #252525; /* Alternate row background */
+  }
+
+  table tbody tr:hover {
+    background-color: #333; /* Highlight row on hover */
+  }
+
+  /* Styling for username cells */
+  table tbody tr td:first-child {
+    color: #859F3D; /* Accent color for usernames */
+    font-weight: bold;
+  }
+
+  /* Styling for username cells */
+  table tbody tr td:nth-child(2) {
+    color: #859F3D; /* Green color for usernames */
+    font-weight: bold;
+  }
+
+  /* Button styling */
+  .btn-danger {
+    background-color: #ff4d4d; /* Danger red color */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+
+  .btn-danger:hover {
+    background-color: #d93636; /* Darker red on hover */
+    transform: scale(1.05); /* Slightly enlarge on hover */
+  }
+
+  /* Profile Page Styling */
+  .profile-container {
+      max-width: 500px;
+      margin: 40px auto 0 auto;
+      background: #23281e;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+      padding: 32px 28px 28px 28px;
+      color: #F6FCDF;
+      animation: fadeIn 0.7s;
+  }
+
+  .profile-container h1 {
+      font-size: 2.2rem;
+      color: #859F3D;
+      margin-bottom: 10px;
+      text-align: center;
+      font-weight: 600;
+  }
+
+  .profile-container h3 {
+      color: #b2c2bf;
+      margin-top: 24px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+      font-weight: 500;
+  }
+
+  .profile-container ul {
+      padding-left: 22px;
+      margin-bottom: 0;
+  }
+
+  .profile-container li {
+      margin-bottom: 4px;
+      font-size: 1.05em;
+  }
+
+  .profile-container .text-muted {
+      color: #b2c2bf !important;
+      font-size: 0.98em;
+      margin-top: 2px;
+  }
+
+  /* Edit Profile Form */
+  .profile-container form {
+      background: #1A1A19;
+      border-radius: 10px;
+      padding: 18px 16px 12px 16px;
+      margin-top: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  }
+
+  .profile-container .form-label {
+      color: #F6FCDF;
+      font-weight: 500;
+      margin-bottom: 4px;
+  }
+
+  .profile-container input[type="text"],
+  .profile-container input[type="number"] {
+      width: 100%;
+      padding: 8px 10px;
+      margin-bottom: 14px;
+      border: 1px solid #859F3D;
+      border-radius: 5px;
+      background: #31511E;
+      color: #F6FCDF;
+      font-family: 'Poppins', sans-serif;
+      font-size: 1em;
+      transition: border-color 0.3s;
+  }
+
+  .profile-container input[type="text"]:focus,
+  .profile-container input[type="number"]:focus {
+      border-color: #F6FCDF;
+      outline: none;
+  }
+
+  .profile-container button[type="submit"] {
+      width: 100%;
+      padding: 10px;
+      background: linear-gradient(to right, #859F3D, #31511E);
+      color: #1A1A19;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.1em;
+      font-weight: bold;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+      margin-top: 8px;
+  }
+
+  .profile-container button[type="submit"]:hover {
+      background: linear-gradient(to right, #31511E, #859F3D);
+      transform: translateY(-1px);
+  }
+
+  /* Footer styling for 2Post */
+  footer {
+      background: #23281e !important;
+      border-top: 2px solid #859F3D !important;
+      margin-top: 40px;
+      padding: 18px 0 14px 0 !important;
+      width: 100%;
+      font-family: 'Poppins', sans-serif;
+      box-shadow: 0 -2px 12px rgba(0,0,0,0.18);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+
+  footer a {
+      color: #859F3D !important;
+      font-weight: 600;
+      font-size: 1.08em;
+      text-decoration: underline;
+      transition: color 0.2s;
+      margin-right: 18px;
+  }
+
+  footer a:hover {
+      color: #F6FCDF !important;
+      text-shadow: 0 0 6px #859F3D;
+  }
+
+  footer span {
+      color: #b2c2bf !important;
+      font-size: 1em;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+  }
+
+  /* Custom select dropdown styling for admin search form */
+  select {
+      width: 100%;
+      padding: 10px 36px 10px 12px;
+      margin-bottom: 16px;
+      border: 1.5px solid #859F3D;
+      border-radius: 6px;
+      background-color: #31511E;
+      color: #F6FCDF;
+      font-family: 'Poppins', sans-serif;
+      font-size: 1em;
+      appearance: none; /* Remove default arrow */
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      background-image: url("data:image/svg+xml;charset=UTF-8,<svg width='16' height='16' fill='gray' xmlns='http://www.w3.org/2000/svg'><path d='M4 6l4 4 4-4'/></svg>");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+      background-size: 18px 18px;
+      transition: border-color 0.3s;
+  }
+
+  select:focus {
+      border-color: #F6FCDF;
+      outline: none;
+      background-color: #3b5a2a;
+  }
+
+  option {
+      background: #23281e;
+      color: #F6FCDF;
+  }
+
+  /* Optional: style the label above the select */
+  label + select {
+      margin-top: 4px;
+  }

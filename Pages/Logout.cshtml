@@ -1,0 +1,17 @@
+@page
+@model ProjectWeb.Pages.Account.LogoutModel
+
+@{
+    Layout = "_Layout";  // Use the same layout as other pages
+}
+
+<h2>Logging out...</h2>
+
+<p>Please wait while we log you out. You will be redirected shortly.</p>
+
+<script>
+    // Optional: Automatically redirect after a short delay
+    setTimeout(function () {
+        window.location.href = '/Index';  // Redirect to home page after logout
+    }, 2000);  // 2 seconds delay
+</script>

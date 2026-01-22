@@ -1,0 +1,91 @@
+@page
+@model ProjectWeb.Pages.ProfileModel
+@{
+    ViewData["Title"] = "Profile";
+}
+
+@inject IHttpContextAccessor Accessor
+
+<div class="container mt-5">
+    <div class="profile-container">
+        <h1 class="display-4">@Model.Username</h1>
+        <hr />
+        <h3>Hobbies</h3>
+        @if (Model.Hobbies != null && Model.Hobbies.Count > 0)
+        {
+            <ul>
+            @foreach (var hobby in Model.Hobbies)
+            {
+                <li>@hobby</li>
+            }
+            </ul>
+        }
+        else
+        {
+            <p class="text-muted">No hobbies listed.</p>
+        }
+
+        <hr />
+        <h3>Profile Info</h3>
+        <ul>
+            <li><strong>Phone Number:</strong> @Model.Phone</li>
+            <li><strong>Age:</strong> @Model.Age</li>
+            <li><strong>Gender:</strong> @Model.Gender</li>
+        </ul>
+
+        <hr />
+        <h3>Edit Profile</h3>
+        <form method="post">
+            <div asp-validation-summary="All" class="text-danger"></div>
+            <div class="mb-3">
+                <label class="form-label">Phone Number</label>
+                <input asp-for="Phone" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Hobby 1</label>
+                <input asp-for="Hobby" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Hobby 2</label>
+                <input asp-for="Hobby2" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Hobby 3</label>
+                <input asp-for="Hobby3" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Gender</label>
+                <div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" asp-for="Gender" value="Male" id="genderMale" />
+                        <label class="form-check-label" for="genderMale">Male</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" asp-for="Gender" value="Female" id="genderFemale" />
+                        <label class="form-check-label" for="genderFemale">Female</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" asp-for="Gender" value="Other" id="genderOther" />
+                        <label class="form-check-label" for="genderOther">Other</label>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Year Born</label>
+                <input asp-for="YearBorn" class="form-control" type="number" min="1900" max="@DateTime.Now.Year" />
+            </div>
+            <hr />
+            <h4>Change Password</h4>
+            <div class="mb-3">
+                <label class="form-label">Current Password</label>
+                <input asp-for="CurrentPassword" class="form-control" type="password" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">New Password</label>
+                <input asp-for="NewPassword" class="form-control" type="password" />
+            </div>
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+        </form>
+    </div>
+</div>
+

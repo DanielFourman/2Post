@@ -1,0 +1,50 @@
+﻿@page
+@model ProjectWeb.Pages.IndexModel
+@inject IHttpContextAccessor Accessor
+
+@{
+    var username = Accessor.HttpContext.Session.GetString("username");
+}
+
+<div class="container">
+    @foreach (var post in Model.Posts)
+    {
+        <div class="Post">
+            <div class="content-wrapper">
+                <!-- Username at the top-left -->
+                <div class="Post-username">
+                    @if (post.UserRole == "Admin")
+                    {
+                        <span class="admin-username">@post.Username</span>
+                    }
+                    else
+                    {
+                        <span>@post.Username</span>
+                    }
+                </div>
+
+                <!-- Post content -->
+                <div class="Post-content">
+                    <p>@post.Content</p>
+                    @if (!string.IsNullOrEmpty(post.ImagePath))
+                    {
+                        <img src="@post.ImagePath" alt="Post Image" class="Post-image" />
+                    }
+                </div>
+
+                <!-- Datetime below the content -->
+                <div class="Post-datetime">
+                    <small>@post.PostedAt.ToString("g")</small> <!-- Display date in a readable format -->
+                </div>
+
+                <!-- Admin-only delete button -->
+                @if (Model.Role == "Admin")
+                {
+                    <form method="post" asp-page-handler="Delete" asp-route-postedAt="@post.PostedAt.ToString("o")" class="delete-button">
+                        <button type="submit" class="btn btn-danger btn-smaller">X</button>
+                    </form>
+                }
+            </div>
+        </div>
+    }
+</div>

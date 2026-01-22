@@ -1,0 +1,437 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\2Post.bundle.scp.css",
+      "PackagePath": "staticwebassets\\2Post.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\026c07bc-43cf-41f3-83a1-6d4d0acf0e0c.jpg",
+      "PackagePath": "staticwebassets\\images\\026c07bc-43cf-41f3-83a1-6d4d0acf0e0c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\03b2984f-f3a1-4a3a-9063-2ca1ae07675a.jpg",
+      "PackagePath": "staticwebassets\\images\\03b2984f-f3a1-4a3a-9063-2ca1ae07675a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\0c9e7644-128a-4f1a-9d1f-e52e38f37570.png",
+      "PackagePath": "staticwebassets\\images\\0c9e7644-128a-4f1a-9d1f-e52e38f37570.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\0edd5aad-f4cc-4760-b544-6ad0a46c872a.png",
+      "PackagePath": "staticwebassets\\images\\0edd5aad-f4cc-4760-b544-6ad0a46c872a.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\1016d624-ee9d-4e30-a94d-41e1eea0f2f1.jpg",
+      "PackagePath": "staticwebassets\\images\\1016d624-ee9d-4e30-a94d-41e1eea0f2f1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\1a347ba9-72dd-4c85-967d-549e11b719d0.jpg",
+      "PackagePath": "staticwebassets\\images\\1a347ba9-72dd-4c85-967d-549e11b719d0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\2922903e-a1c3-4db8-a9b5-99fcb3093c0a.jpg",
+      "PackagePath": "staticwebassets\\images\\2922903e-a1c3-4db8-a9b5-99fcb3093c0a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\29265d53-f4ff-4622-9d07-c06c6fcf56e9.jpg",
+      "PackagePath": "staticwebassets\\images\\29265d53-f4ff-4622-9d07-c06c6fcf56e9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\2d570bf3-8dfd-49eb-9963-47e4052f0fea.png",
+      "PackagePath": "staticwebassets\\images\\2d570bf3-8dfd-49eb-9963-47e4052f0fea.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\4103d365-e5cc-4dfc-9022-642a74107e1f.jpeg",
+      "PackagePath": "staticwebassets\\images\\4103d365-e5cc-4dfc-9022-642a74107e1f.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\43f87028-5f51-4f2c-85da-e298bf6058c6.jpg",
+      "PackagePath": "staticwebassets\\images\\43f87028-5f51-4f2c-85da-e298bf6058c6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\4bbe57ea-3ff1-4e54-a848-77523c9cf2a2.jpg",
+      "PackagePath": "staticwebassets\\images\\4bbe57ea-3ff1-4e54-a848-77523c9cf2a2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\54d3c615-bce9-43e2-86a1-a0068c471374.png",
+      "PackagePath": "staticwebassets\\images\\54d3c615-bce9-43e2-86a1-a0068c471374.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\55e03b10-ff05-4c08-a5c0-bda0058b5760.jpg",
+      "PackagePath": "staticwebassets\\images\\55e03b10-ff05-4c08-a5c0-bda0058b5760.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\5dc0b19e-cfd0-4995-906b-1b22bdd4931d.jpg",
+      "PackagePath": "staticwebassets\\images\\5dc0b19e-cfd0-4995-906b-1b22bdd4931d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\66d61938-5fd0-41ab-8fbc-f64876aab369.png",
+      "PackagePath": "staticwebassets\\images\\66d61938-5fd0-41ab-8fbc-f64876aab369.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\73063a99-a0e1-4eac-903d-f755a4cdd403.png",
+      "PackagePath": "staticwebassets\\images\\73063a99-a0e1-4eac-903d-f755a4cdd403.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\7ab9896c-2f2e-4c6d-8c75-351c502f568e.jpg",
+      "PackagePath": "staticwebassets\\images\\7ab9896c-2f2e-4c6d-8c75-351c502f568e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\7ad21dac-43a4-4805-a83e-06cd0dc7eadd.png",
+      "PackagePath": "staticwebassets\\images\\7ad21dac-43a4-4805-a83e-06cd0dc7eadd.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\7f43bcf5-1234-4dd2-b72b-b9d628b35765.png",
+      "PackagePath": "staticwebassets\\images\\7f43bcf5-1234-4dd2-b72b-b9d628b35765.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\800e99df-2804-479a-89fe-0097fca2707e.jpg",
+      "PackagePath": "staticwebassets\\images\\800e99df-2804-479a-89fe-0097fca2707e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\8eac6c7c-4fa7-48b2-960d-63160d7000eb.png",
+      "PackagePath": "staticwebassets\\images\\8eac6c7c-4fa7-48b2-960d-63160d7000eb.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\97464321-f76b-40bf-85cb-354ab7476823.jpg",
+      "PackagePath": "staticwebassets\\images\\97464321-f76b-40bf-85cb-354ab7476823.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\9877947a-1b56-483b-b1b6-566ea40c6ed1.png",
+      "PackagePath": "staticwebassets\\images\\9877947a-1b56-483b-b1b6-566ea40c6ed1.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\9e31a758-f9f6-43bd-817c-b44ed84025c9.jpg",
+      "PackagePath": "staticwebassets\\images\\9e31a758-f9f6-43bd-817c-b44ed84025c9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\a3d39586-cbfa-4172-a4e3-5ba290833fda.png",
+      "PackagePath": "staticwebassets\\images\\a3d39586-cbfa-4172-a4e3-5ba290833fda.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\a865e3bc-e2df-4e2a-904b-93998996d647.jpg",
+      "PackagePath": "staticwebassets\\images\\a865e3bc-e2df-4e2a-904b-93998996d647.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\a8a14d4d-55e0-4e9e-9e3a-0b55ac0f79c1.png",
+      "PackagePath": "staticwebassets\\images\\a8a14d4d-55e0-4e9e-9e3a-0b55ac0f79c1.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\abfe3af6-9602-400d-b380-cc83a63e6136.jpg",
+      "PackagePath": "staticwebassets\\images\\abfe3af6-9602-400d-b380-cc83a63e6136.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\b28caeb3-1a44-45bc-94da-cd7aa4daf27a.jpg",
+      "PackagePath": "staticwebassets\\images\\b28caeb3-1a44-45bc-94da-cd7aa4daf27a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\bdae2e77-3309-4eee-ba71-a94c4d275605.jpg",
+      "PackagePath": "staticwebassets\\images\\bdae2e77-3309-4eee-ba71-a94c4d275605.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\c8dff808-8692-42db-bda2-e90c927c2a1a.png",
+      "PackagePath": "staticwebassets\\images\\c8dff808-8692-42db-bda2-e90c927c2a1a.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\d19ec5b6-f85e-4874-a766-eb0f05e8dd05.png",
+      "PackagePath": "staticwebassets\\images\\d19ec5b6-f85e-4874-a766-eb0f05e8dd05.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\d29d1460-c9d0-4715-85e9-443dda1c49bf.jpg",
+      "PackagePath": "staticwebassets\\images\\d29d1460-c9d0-4715-85e9-443dda1c49bf.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\d30a032d-43d9-47bc-807c-b12c89576af8.jpg",
+      "PackagePath": "staticwebassets\\images\\d30a032d-43d9-47bc-807c-b12c89576af8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\d5eb8aeb-8324-4325-9013-2b7c2b426c20.png",
+      "PackagePath": "staticwebassets\\images\\d5eb8aeb-8324-4325-9013-2b7c2b426c20.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\db70fffa-70ba-4e92-b7cb-aad57312a5aa.jpg",
+      "PackagePath": "staticwebassets\\images\\db70fffa-70ba-4e92-b7cb-aad57312a5aa.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\dc59b86d-4f92-495b-b498-f6258ab10439.jpg",
+      "PackagePath": "staticwebassets\\images\\dc59b86d-4f92-495b-b498-f6258ab10439.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\f19bb67d-4dcd-435e-b13a-7a111e7e91dd.jpg",
+      "PackagePath": "staticwebassets\\images\\f19bb67d-4dcd-435e-b13a-7a111e7e91dd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\f56243b9-a1d7-42a3-928f-4d5fa98540cf.jpg",
+      "PackagePath": "staticwebassets\\images\\f56243b9-a1d7-42a3-928f-4d5fa98540cf.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\f5cf6c86-d34f-45a3-8fe4-80a27eb9b87e.jpg",
+      "PackagePath": "staticwebassets\\images\\f5cf6c86-d34f-45a3-8fe4-80a27eb9b87e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\f8030732-b272-4fdb-90e8-4fa5386f1f47.jpg",
+      "PackagePath": "staticwebassets\\images\\f8030732-b272-4fdb-90e8-4fa5386f1f47.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\images\\f83c7f49-f531-466e-b008-faeccfef380a.png",
+      "PackagePath": "staticwebassets\\images\\f83c7f49-f531-466e-b008-faeccfef380a.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Desktop\\2Post\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.2Post.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.2Post.props",
+      "PackagePath": "build\\2Post.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.2Post.props",
+      "PackagePath": "buildMultiTargeting\\2Post.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.2Post.props",
+      "PackagePath": "buildTransitive\\2Post.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

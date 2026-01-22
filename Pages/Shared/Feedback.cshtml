@@ -1,0 +1,19 @@
+@page
+@model ProjectWeb.Pages.Shared.FeedbackModel
+
+<div class="container mt-5">
+    <h2>Feedback</h2>
+    <form method="post">
+        <div asp-validation-summary="All" class="text-danger"></div>
+        <div class="mb-3">
+            <label for="FeedbackText" class="form-label">Your Feedback</label>
+            <textarea asp-for="FeedbackText" class="form-control" id="FeedbackText" rows="4" required></textarea>
+            <span asp-validation-for="FeedbackText" class="text-danger"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+    @if (Model.SuccessMessage != null)
+    {
+        <div class="alert alert-success mt-3">@Model.SuccessMessage</div>
+    }
+</div>
